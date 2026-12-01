@@ -1,387 +1,177 @@
-<div align="center">
+<h1 align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:17132D,55:4C1D95,100:3730A3&amp;height=195&amp;section=header&amp;text=Suman%20Jhanp&amp;fontSize=64&amp;fontAlignY=40&amp;fontColor=FFFFFF&amp;animation=fadeIn" width="100%" alt="Suman Jhanp">
+</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suman%20Jhanp&fontSize=58&fontAlignY=35&desc=Full-Stack%20MERN%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=56&descAlign=50&animation=twinkling&fontColor=ffffff" width="100%" alt="header"/>
+<p align="center"><strong>Full-Stack MERN Developer · Backend &amp; QA</strong></p>
 
-<a href="https://github.com/codecsuman">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=850&lines=Hi+there%2C+I'm+Suman+Jhanp+%F0%9F%91%8B;Full-Stack+MERN+Developer+%F0%9F%92%BB;NestJS+Microservices+Developer+%F0%9F%9B%A0%EF%B8%8F;Aspiring+Data+Analyst+%F0%9F%93%8A;Dockerized+%26+Deployed+Apps+on+AWS+%E2%98%81%EF%B8%8F;240%2B+LeetCode+Problems+Solved+%F0%9F%A7%A9;Building+Scalable+Systems+%F0%9F%9A%80" alt="typing"/>
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2400&amp;pause=900&amp;repeat=false&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=44&amp;lines=React+%26+TypeScript;Node.js+%26+NestJS;Docker+%26+AWS;Web+apps%2C+APIs+%26+dashboards" width="480" alt="React, TypeScript, Node.js, NestJS, Docker, and AWS">
+</p>
 
-<br/><br/>
+<p align="center"><strong>Open to full-time roles and freelance projects</strong> · Kolkata, India</p>
 
-<img src="https://komarev.com/ghpvc/?username=codecsuman&label=Profile%20Views&color=9333ea&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/codecsuman?label=Followers&style=for-the-badge&color=blueviolet"/>
-<img src="https://img.shields.io/github/stars/codecsuman?label=Stars&style=for-the-badge&color=yellow"/>
+<p align="center">
+  <a href="https://sumanjhanp.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="View portfolio"></a>
+  <a href="https://portfolio-codecsumans-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio%20V2-18181B?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="View alternate portfolio"></a>
+  <a href="https://github.com/codecsuman/codecsuman/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-312E81?style=for-the-badge" alt="View résumé PDF"></a>
+  <a href="https://www.linkedin.com/in/suman-jhanp-235a622b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=codecsuman&amp;label=Profile%20Views&amp;color=6D28D9&amp;style=flat-square" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/codecsuman?style=flat-square&amp;label=Followers&amp;color=6D28D9" alt="GitHub followers">
+  <img src="https://img.shields.io/github/stars/codecsuman?style=flat-square&amp;label=Stars&amp;color=6D28D9" alt="GitHub stars">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Netlify-9333EA?style=for-the-badge&logo=netlify&logoColor=white&labelColor=1a1a2e)](https://sumanjhanp.netlify.app/)
-[![Portfolio v2](https://img.shields.io/badge/🚀_Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111)](https://portfolio-codecsumans-projects.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-codecsuman-181717?style=for-the-badge&logo=github)](https://github.com/codecsuman)
-[![LeetCode](https://img.shields.io/badge/LeetCode-sumanjhanp1-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sumanjhanp1/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/suman-jhanp-235a622b8/)
-[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-E11D48?style=for-the-badge)](https://github.com/codecsuman/codecsuman/blob/main/Resume.pdf)
+## About Me
 
-</div>
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="185" alt="Animated coding illustration">
 
----
-
-# 🌟 About Me
-
-<img align="right" alt="coding" width="270" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+I build React interfaces and Node.js APIs for booking, e-commerce, and real-time workflows. My internship also gives me hands-on experience testing web applications and documenting defects.
 
 ```javascript
 const suman = {
-  education: "🎓 B.Tech in Information Technology (2022–2026)",
-  college: "🏛️ RCC Institute of Information Technology, Kolkata",
-  cgpa: "📈 6.80/10",
-  location: "📍 Kolkata, India",
-  role: "💼 Full-Stack MERN Developer & Aspiring Data Analyst",
-  experience: "🏢 MERN Stack Developer Intern @ PAS Digital Technologies (May 2026–Present)",
-  stack: ["MongoDB", "Express.js", "React.js", "Node.js", "NestJS", "TypeScript", "Socket.IO"],
-  backendArchitecture: ["NestJS Microservices", "REST APIs", "Event-Driven Design"],
-  devops: ["Docker", "Kubernetes", "AWS (EC2, S3, IAM)", "CI/CD", "Jenkins", "Nginx", "PM2"],
-  messagingAndCache: ["Redis", "RabbitMQ"],
-  testing: ["Manual Testing", "Playwright (E2E)", "UAT", "Bug Reporting", "Postman (API Testing)"],
-  analytics: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly", "Power BI", "Excel"],
-  core: ["DSA", "DBMS", "OS", "OOP"],
-  deployedOn: ["Vercel", "Netlify", "Render", "AWS"],
-  currentFocus: "Building scalable full-stack systems, containerizing apps, and transforming raw data into insights",
-  funFact: "I write code by day and solve LeetCode by night ⚡"
+  location: "Kolkata, India",
+  education: {
+    degree: "B.Tech in Information Technology",
+    college: "RCC Institute of Information Technology",
+    years: "2022–2026",
+    cgpa: "6.80/10",
+  },
+  experience: {
+    role: "MERN Stack Developer Intern",
+    company: "PAS Digital Technologies",
+    since: "May 2026",
+  },
+  interests: ["Full-stack development", "Backend architecture", "Data analytics"],
 };
 ```
 
-<br clear="right"/>
-
-## 💡 Quick Highlights
-
-- 🔭 Building **scalable MERN applications** with authentication, dashboards, real-time workflows, and payment integrations
-- 🧱 Working with **NestJS** and **microservices architecture** for modular, scalable backends
-- 🐳 **Containerizing full-stack apps with Docker** and deploying them on **AWS EC2 / S3**
-- ☸️ Learning **Kubernetes** and **Jenkins** for orchestration and automated CI/CD pipelines
-- ⚡ Working with **Redis** (caching) and **RabbitMQ** (message queues) for scalable backends
-- 🧪 Doing **manual testing** and **end-to-end testing with Playwright** on real products during my internship
-- 📊 Deepening my knowledge in **Data Analytics, EDA, Power BI, and dashboard storytelling**
-- 👯 Open to collaborating on **Full-Stack**, **Open-Source**, and **Data-Driven** projects
-- 💬 Ask me about **React, Node.js, NestJS, MongoDB, Docker, AWS, Python, SQL, and Data Visualization**
-- 🧩 Solved **240+ DSA problems** with consistent daily practice
-- 📫 Reach me through **[LinkedIn](https://www.linkedin.com/in/suman-jhanp-235a622b8/)** or explore my **[Portfolio](https://sumanjhanp.netlify.app/)**
-
----
-
-# 🛠️ Tech Stack & Skills
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css&theme=dark"/></td>
-</tr>
-<tr>
-<td align="center"><b>Frontend/Backend</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,nestjs,tailwind,bootstrap&theme=dark"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td align="center"><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres,redis&theme=dark"/></td>
-</tr>
-<tr>
-<td align="center"><b>Messaging & Cache</b></td>
-<td><img src="https://skillicons.dev/icons?i=redis,rabbitmq&theme=dark"/></td>
-</tr>
-<tr>
-<td align="center"><b>DevOps/Cloud</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,nginx,git,github&theme=dark"/></td>
-</tr>
-<tr>
-<td align="center"><b>Testing / QA</b></td>
-<td>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/Manual_Testing-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/UAT-0A66C2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td align="center"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=postman,vscode,vercel,netlify&theme=dark"/></td>
-</tr>
-<tr>
-<td align="center"><b>System Design</b></td>
-<td>NestJS Microservices · Event Sourcing · CQRS · Rate Limiting · Consistent Hashing · Video Streaming · Payment Systems · WebRTC · Gossip Protocol · Queue Patterns</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microservices-0A66C2?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white"/>
-<img src="https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square&logo=shadcnui&logoColor=white"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-3B82F6?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-
-</div>
-
----
-
-# 🚀 Featured MERN Projects
-
-> Showcasing my strongest **full-stack MERN projects** with authentication, dashboards, cloud storage, real-time workflows, and payment integrations.
+<br clear="right">
 
----
+### Quick Highlights
 
-## 🍔 Food Delivery App
+- Built web apps with authentication, role-based dashboards, real-time updates, and payment integrations.
+- Worked with NestJS microservices, REST APIs, Redis caching, and RabbitMQ queues.
+- Containerized MERN apps with Docker and deployed applications using AWS EC2 and S3.
+- Wrote test cases and bug reports, and used Playwright and Postman to check workflows and APIs.
+- Solved **240+ problems** on LeetCode and built analytics projects using Python, SQL, and Excel.
 
-<div align="center">
+## Tech Stack & Skills
 
-[![Repo](https://img.shields.io/badge/🔗_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codecsuman/food-delivery-app#-about)
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://food-delivery-app-pink-iota.vercel.app/)
+| Area | Tools and skills |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Java, Python, SQL, HTML, CSS |
+| Frontend | React, Vite, Tailwind CSS, Bootstrap, shadcn/ui, Zustand |
+| Backend | Node.js, Express.js, NestJS, REST APIs, Socket.IO, JWT |
+| Data and messaging | MongoDB, MySQL, PostgreSQL, SQLite, Redis, RabbitMQ |
+| Cloud and deployment | Docker, Docker Compose, AWS EC2, S3, IAM, GitHub Actions, Linux, Nginx, PM2 |
+| Testing | Playwright, Postman, manual testing, regression testing, UAT |
+| Platforms and tools | Git, GitHub, Vercel, Netlify, Render, Cloudinary, VS Code |
+| Analytics | Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter, Excel, Power BI |
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,nestjs,mongodb,docker,aws&amp;theme=dark&amp;perline=4" alt="React, TypeScript, Node.js, Express, NestJS, MongoDB, Docker, and AWS">
+</p>
 
-- 🍽️ Built a **full-stack food ordering platform** for both **customers** and **restaurant owners**
-- 🔐 Implemented **secure signup, login, JWT authentication, and email verification**
-- 🔎 Added **restaurant search** by **name, city, and cuisine**
-- 🛒 Developed **cart management** and **Stripe checkout** for seamless ordering
-- 📦 Enabled **real-time order status tracking**
-- 🌗 Added **Light / Dark mode toggle** with a fully responsive UI
-- 🧑‍🍳 Created a **restaurant owner dashboard** to manage restaurants, menus, images, and live orders
-- 🖼️ Integrated **Cloudinary** for image upload and optimized media handling
+**Currently studying** · Kubernetes, Jenkins, and system design topics such as event sourcing, CQRS, rate limiting, consistent hashing, queues, WebRTC, and payment systems.
 
-### 🛠 Tech Stack
+## Featured MERN Projects
 
-**Backend:** Node.js · Express · TypeScript · MongoDB · Mongoose · JWT · Cloudinary · Stripe · Mailtrap · tsx  
-**Frontend:** React · Vite · TypeScript · Tailwind CSS · shadcn/ui · Zustand · React Router · Axios · Sonner
+### Food Delivery App
 
----
+- Built ordering workflows with email verification, restaurant search, cart management, Stripe checkout, and real-time order tracking.
+- Developed a restaurant owner dashboard for managing menus, Cloudinary uploads, and incoming orders. The interface supports light and dark mode.
 
-## 🏥 Doctor Appointment Booking Platform
+**Stack** · React, Vite, TypeScript, Tailwind CSS, shadcn/ui, Zustand, Node.js, Express, MongoDB, Mongoose, JWT, Stripe, Cloudinary, Mailtrap
 
-<div align="center">
+[Live demo](https://food-delivery-app-pink-iota.vercel.app/) · [Source code](https://github.com/codecsuman/food-delivery-app)
 
-[![Repo](https://img.shields.io/badge/🔗_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codecsuman/Doctor-Appointment-Booking)
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://doctor-appointment-booking-roan.vercel.app/)
+### Doctor Appointment Booking Platform
 
-</div>
+- Built appointment scheduling with REST APIs, JWT authentication, bcrypt, and a role-based admin dashboard.
+- Integrated Stripe and Razorpay for online payments.
 
-- 🏗️ Designed and developed a **scalable healthcare booking platform** using the **MERN stack**
-- 🔐 Implemented **secure authentication and authorization** using **JWT** and **bcrypt**
-- ⚡ Built **RESTful APIs** and appointment scheduling workflows for faster booking
-- 💳 Integrated **Stripe** and **Razorpay** for secure online transactions
-- 🖥️ Developed a **role-based admin dashboard** for doctors, users, appointments, and workflows
-- 📱 Delivered a responsive and user-friendly experience across devices
+**Stack** · MongoDB, Express, React, Node.js, JWT, Stripe, Razorpay
 
-**Tech Stack:** MongoDB · Express.js · React.js · Node.js · JWT · Stripe · Razorpay
+[Live demo](https://doctor-appointment-booking-roan.vercel.app/) · [Source code](https://github.com/codecsuman/Doctor-Appointment-Booking)
 
----
+### Job Portal Web Application
 
-## 💼 Job Portal Web Application
+- Built candidate workflows for job search, filtering, résumé upload, and application tracking.
+- Developed an employer dashboard, REST APIs, and a responsive React interface.
 
-<div align="center">
+**Stack** · MongoDB, Express, React, Node.js, Tailwind CSS, JWT
 
-[![Repo](https://img.shields.io/badge/🔗_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codecsuman/suman_job_portal)
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://suman-job-portal.vercel.app)
+[Live demo](https://suman-job-portal.vercel.app) · [Source code](https://github.com/codecsuman/suman_job_portal)
 
-</div>
+### Instagram Clone
 
-- 🔎 Developed a **full-stack job portal** with authentication, job search, filtering, and application tracking
-- 🛠️ Designed scalable **RESTful APIs** and optimized database queries
-- 📊 Implemented **dynamic search and filtering** for a better user experience
-- 📄 Added **resume upload** and **employer dashboard** for an end-to-end recruitment workflow
-- 📱 Built a responsive frontend with **React.js** and **Tailwind CSS**
+- Built profiles, posts, likes, comments, and Cloudinary media uploads.
+- Used Socket.IO for real-time chat and notifications.
 
-**Tech Stack:** MongoDB · Express.js · React.js · Node.js · Tailwind CSS · JWT
+**Stack** · MongoDB, Express, React, Node.js, Socket.IO, Cloudinary
 
----
+[Live demo](https://instagram-ohuy.vercel.app/) · [Source code](https://github.com/codecsuman/instagram)
 
-## 📸 Instagram Clone
+## DevOps & Cloud Skills
 
-<div align="center">
+- **Docker** · Wrote Dockerfiles, used multi-stage builds, and configured Docker Compose for frontend, backend, and database services.
+- **AWS** · Deployed applications to EC2 with Nginx and PM2, used S3 for storage and static hosting, and worked with IAM and security groups.
+- **CI/CD** · Used GitHub Actions for CI/CD and am building my knowledge of Jenkins pipelines and Kubernetes orchestration.
 
-[![Repo](https://img.shields.io/badge/🔗_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codecsuman/instagram)
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://instagram-ohuy.vercel.app/)
+## Testing & QA Skills
 
-</div>
+- Test web applications against business requirements through functional, UI, regression, and user acceptance testing.
+- Write test cases, document defects with reproduction steps, and verify fixes.
+- Use Playwright for end-to-end browser testing and Postman for API testing.
 
-- 📱 Built a **social media application** with authentication, posts, likes, comments, and user profiles
-- 💬 Implemented **real-time communication** using **Socket.IO** for chat and live notifications
-- ☁️ Integrated **Cloudinary** for media upload, storage, and optimized delivery
-- ⚙️ Improved frontend performance and state management for a smooth user experience
+## Data Analytics Projects
 
-**Tech Stack:** MongoDB · Express.js · React.js · Node.js · Socket.IO · Cloudinary
+### Sales Data EDA Project
 
----
+Explored **1,000+ synthetic retail transactions** generated with Faker and NumPy. The Plotly analysis shows sales and profit by category and region, including **₹1.31 crore in sales** and **₹32.9 lakh in profit** in the synthetic dataset.
 
-# ☁️ DevOps & Cloud Skills
+**Stack** · Python, Pandas, NumPy, Faker, Plotly, Jupyter
 
-> Containerizing and deploying modern full-stack applications with production-ready workflows.
+[Live demo](https://eda-data-analysis.vercel.app)
 
-<div align="center">
+### Blinkit Grocery Sales Dashboard
 
-| 🐳 Docker | ☁️ AWS | ⚙️ CI/CD & Tools |
-|:---:|:---:|:---:|
-| Dockerfile authoring | EC2 deployment | GitHub Actions |
-| Multi-stage builds | S3 storage & hosting | Jenkins pipelines |
-| Docker Compose | IAM roles & policies | Nginx reverse proxy |
-| Image optimization | Security Groups & VPC basics | PM2 process manager |
-| Container networking | Route 53 basics | Linux shell scripting |
-| Kubernetes basics | Environment management | Redis & RabbitMQ |
+Built an Excel dashboard from **8,523 records** using PivotTables and charts. It tracks performance by product and outlet and shows **₹12 lakh+ in total sales**, **₹141 average sales**, and a **3.97 average rating**.
 
-</div>
+**Stack** · Excel, PivotTables, charts
 
-- 🐳 Dockerized MERN apps with separate services for frontend, backend, and database
-- ☸️ Learning **Kubernetes** for container orchestration and scaling
-- ☁️ Deployed applications on **AWS EC2** with **Nginx** and **PM2**
-- 🗂️ Used **AWS S3** for static hosting and media storage
-- 🔄 Set up **CI/CD pipelines** using **GitHub Actions** and **Jenkins**
-- ⚡ Using **Redis** for caching and **RabbitMQ** for message queues
-- 🔐 Managed **environment variables, IAM roles, SSH keys, and production deployment workflows**
+[Live demo](https://blinkit-analysis-hazel.vercel.app)
 
----
+### Blinkit Sales Analysis
 
-# 🧪 Testing & QA Skills
+Queried **8,523 records** with SQLite and visualized revenue, outlet performance, and product category trends with Python.
 
-> Making sure products work properly before users see them.
+**Stack** · Python, SQLite, Pandas, Matplotlib, Seaborn
 
-- 🖱️ Doing **manual testing** of web applications (functional, UI, and regression testing)
-- 🎭 Testing products with **Playwright** (end-to-end browser testing) at my internship
-- 📝 Writing **test cases**, **bug reports**, and **UAT documentation**
-- 🔌 Testing APIs with **Postman**
+[Live demo](https://blinkit-sales-analysis.vercel.app)
 
----
+## LeetCode Progress
 
-# 📊 Data Analytics Projects
+**240+ problems solved.** I practice arrays, strings, linked lists, stacks, queues, trees, graphs, and dynamic programming.
 
-> Turning raw data into actionable insights through EDA, dashboards, and business intelligence reporting.
+<p align="center">
+  <a href="https://leetcode.com/u/sumanjhanp1/"><img src="https://leetcard.jacoblin.cool/sumanjhanp1?theme=dark&amp;ext=heatmap&amp;border=0&amp;radius=12" width="470" alt="LeetCode statistics and activity heatmap for sumanjhanp1"></a>
+</p>
 
-<div align="center">
+## Developer Quote
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" alt="Developer quote of the day">
+</p>
 
-## 🛒 Sales Data EDA Project
+## Connect With Me
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://eda-data-analysis.vercel.app)
+I’m open to **full-stack and backend roles** and freelance projects involving **React dashboards, booking or e-commerce apps, API integrations, deployment, or testing**.
 
-- 🔍 Performed **end-to-end EDA** on **1,000+ retail transactions**
-- 🧪 Generated a **synthetic dataset** using **Faker** and **NumPy**
-- 💰 Surfaced **₹1.31 Cr total sales** and **₹32.9 L profit**
-- 📦 Identified the **top category** and **best-performing region**
-- 📊 Built **interactive dashboards** using **Plotly**
+[Message me on LinkedIn](https://www.linkedin.com/in/suman-jhanp-235a622b8/) · [View my portfolio](https://sumanjhanp.netlify.app/) · [Browse my GitHub projects](https://github.com/codecsuman?tab=repositories) · [LeetCode](https://leetcode.com/u/sumanjhanp1/)
 
-**Tech Stack:** Python · Pandas · NumPy · Plotly · Jupyter
-
-</td>
-<td width="33%" valign="top">
-
-## 🟢 Blinkit Grocery Sales Dashboard
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://blinkit-analysis-hazel.vercel.app)
-
-- 📋 Built an **Excel dashboard** analyzing **8,523+ records**
-- 📈 Generated KPIs like **₹12L+ total sales**, **₹141 avg sales**, **3.97 avg rating**
-- 🥗 Found that **64.6% revenue** comes from **low-fat products**
-- 🏙️ Identified **Tier-3 cities** as top-performing with **39.3% revenue share**
-- 📊 Used **Pivot Tables**, charts, and dashboard storytelling
-
-**Tech Stack:** Excel · Pivot Tables · Charts
-
-</td>
-<td width="33%" valign="top">
-
-## 🐍 Blinkit Sales Analysis
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://blinkit-sales-analysis.vercel.app)
-
-- 🔄 Performed **full-cycle data analysis** on **8,523 transactions**
-- 🗂️ Used **SQLite** for querying, aggregation, and filtering
-- 📊 Built visualizations using **Matplotlib** and **Seaborn**
-- 📉 Identified **revenue trends**, **outlet performance**, and **category insights**
-- 🧠 Combined **Python + SQL** for practical analytics workflows
-
-**Tech Stack:** Python · SQLite · Pandas · Matplotlib · Seaborn
-
-</td>
-  </tr>
-</table>
-
-</div>
-
----
-
-# 🧩 LeetCode Progress
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/sumanjhanp1?theme=dark&font=Baloo&ext=heatmap&border=0&radius=15)](https://leetcode.com/u/sumanjhanp1/)
-
-<br/>
-
-![DSA Progress](https://progress-bar.xyz/65/?title=DSA%20Progress&width=480&color=A855F7)
-
-</div>
-
-- 🎯 Focus Areas: **Arrays, Strings, Linked List, Stack, Queue, Trees, Graphs, Dynamic Programming**
-- 📅 Solved **240+ problems** with consistent daily practice on **[LeetCode](https://leetcode.com/u/sumanjhanp1/)**
-- 🏆 Proficiency: **Arrays & Strings** → **Advanced** | **Trees & Graphs** → **Intermediate** | **DP** → **Intermediate**
-
----
-
-# 💡 Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-</div>
-
----
-
-# 🤝 Connect With Me
-
-<div align="center">
-
-### Let's build something awesome together! 🚀
-
-<a href="https://github.com/codecsuman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/u/sumanjhanp1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://www.linkedin.com/in/suman-jhanp-235a622b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://sumanjhanp.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-<a href="https://github.com/codecsuman/codecsuman/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/Resume-E11D48?style=for-the-badge"/></a>
-<a href="https://portfolio-codecsumans-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio_v2-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-
-<br/><br/>
-
-⭐ **If you find my work useful, consider giving my repositories a star!** ⭐
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%" alt="footer"/>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:17132D,55:4C1D95,100:3730A3&amp;height=86&amp;section=footer" width="100%" alt="">
+</p>
