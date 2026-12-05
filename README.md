@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suman%20Jhanp&fontSize=58&fontAlignY=35&desc=Full-Stack%20MERN%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=56&descAlign=50&animation=twinkling&fontColor=ffffff" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suman%20Jhanp&fontSize=58&fontAlignY=35&desc=Backend-Focused%20Full-Stack%20MERN%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=56&descAlign=50&animation=twinkling&fontColor=ffffff" width="100%" alt="header"/>
 
 <a href="https://github.com/codecsuman">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=850&lines=Hi+there%2C+I'm+Suman+Jhanp+%F0%9F%91%8B;Full-Stack+MERN+Developer+%F0%9F%92%BB;NestJS+Microservices+Developer+%F0%9F%9B%A0%EF%B8%8F;Aspiring+Data+Analyst+%F0%9F%93%8A;Dockerized+%26+Deployed+Apps+on+AWS+%E2%98%81%EF%B8%8F;240%2B+LeetCode+Problems+Solved+%F0%9F%A7%A9;Building+Scalable+Systems+%F0%9F%9A%80" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=850&lines=Hi+there%2C+I'm+Suman+Jhanp+%F0%9F%91%8B;Backend-Focused+Full-Stack+MERN+Developer+%F0%9F%92%BB;NestJS+Microservices+Developer+%F0%9F%9B%A0%EF%B8%8F;Developer+%26+QA+Tester+%F0%9F%A7%AA;Aspiring+Data+Analyst+%F0%9F%93%8A;Dockerized+%26+Deployed+Apps+on+AWS+%E2%98%81%EF%B8%8F;250%2B+DSA+Problems+Solved+%F0%9F%A7%A9;Building+Scalable+Systems+%F0%9F%9A%80" alt="typing"/>
 </a>
 
 <br/><br/>
@@ -35,13 +35,13 @@ const suman = {
   college: "🏛️ RCC Institute of Information Technology, Kolkata",
   cgpa: "📈 6.80/10",
   location: "📍 Kolkata, India",
-  role: "💼 Full-Stack MERN Developer & Aspiring Data Analyst",
-  experience: "🏢 MERN Stack Developer Intern @ PAS Digital Technologies (May 2026–Present)",
+  role: "💼 Backend-Focused Full-Stack MERN Developer & Aspiring Data Analyst",
+  experience: "🏢 MERN Stack Developer I & QA Tester @ PAS Digital Technologies (Intern: May 2026–Nov 2026 | Full-time: Nov 2026–Present)",
   stack: ["MongoDB", "Express.js", "React.js", "Node.js", "NestJS", "TypeScript", "Socket.IO"],
   backendArchitecture: ["NestJS Microservices", "REST APIs", "Event-Driven Design"],
   devops: ["Docker", "Kubernetes", "AWS (EC2, S3, IAM)", "CI/CD", "Jenkins", "Nginx", "PM2"],
   messagingAndCache: ["Redis", "RabbitMQ"],
-  testing: ["Manual Testing", "Playwright (E2E)", "UAT", "Bug Reporting", "Postman (API Testing)"],
+  testing: ["Manual Testing", "Regression Testing", "Playwright (E2E)", "UAT", "Bug Reporting", "Postman (API Testing)"],
   analytics: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly", "Power BI", "Excel"],
   core: ["DSA", "DBMS", "OS", "OOP"],
   deployedOn: ["Vercel", "Netlify", "Render", "AWS"],
@@ -54,16 +54,17 @@ const suman = {
 
 ## 💡 Quick Highlights
 
+- 🏢 Working full-time at **PAS Digital Technologies** on **EMS** and **CRM** products as a **MERN Stack Developer I & QA Tester**
 - 🔭 Building **scalable MERN applications** with authentication, dashboards, real-time workflows, and payment integrations
 - 🧱 Working with **NestJS** and **microservices architecture** for modular, scalable backends
 - 🐳 **Containerizing full-stack apps with Docker** and deploying them on **AWS EC2 / S3**
 - ☸️ Learning **Kubernetes** and **Jenkins** for orchestration and automated CI/CD pipelines
 - ⚡ Working with **Redis** (caching) and **RabbitMQ** (message queues) for scalable backends
-- 🧪 Doing **manual testing** and **end-to-end testing with Playwright** on real products during my internship
+- 🧪 Doing **manual testing** (functional, regression, UAT) and **end-to-end testing with Playwright** on real products at work
 - 📊 Deepening my knowledge in **Data Analytics, EDA, Power BI, and dashboard storytelling**
 - 👯 Open to collaborating on **Full-Stack**, **Open-Source**, and **Data-Driven** projects
 - 💬 Ask me about **React, Node.js, NestJS, MongoDB, Docker, AWS, Python, SQL, and Data Visualization**
-- 🧩 Solved **240+ DSA problems** with consistent daily practice
+- 🧩 Solved **250+ DSA problems** with consistent daily practice
 - 📫 Reach me through **[LinkedIn](https://www.linkedin.com/in/suman-jhanp-235a622b8/)** or explore my **[Portfolio](https://sumanjhanp.netlify.app/)**
 
 ---
@@ -101,6 +102,7 @@ const suman = {
 <td>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
 <img src="https://img.shields.io/badge/Manual_Testing-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Regression_Testing-6D28D9?style=flat-square"/>
 <img src="https://img.shields.io/badge/UAT-0A66C2?style=flat-square"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
 </td>
@@ -268,10 +270,10 @@ const suman = {
 
 > Making sure products work properly before users see them.
 
-- 🖱️ Doing **manual testing** of web applications (functional, UI, and regression testing)
-- 🎭 Testing products with **Playwright** (end-to-end browser testing) at my internship
-- 📝 Writing **test cases**, **bug reports**, and **UAT documentation**
-- 🔌 Testing APIs with **Postman**
+- 🖱️ Doing **manual testing** of web applications (functional, UI, regression, and UAT testing)
+- 🎭 Testing products with **Playwright** (end-to-end browser testing) at work
+- 📝 Writing **test cases**, **bug reports**, and **UAT documentation**, and verifying fixes before release
+- 🔌 Testing REST APIs with **Postman**
 
 ---
 
@@ -348,7 +350,7 @@ const suman = {
 </div>
 
 - 🎯 Focus Areas: **Arrays, Strings, Linked List, Stack, Queue, Trees, Graphs, Dynamic Programming**
-- 📅 Solved **240+ problems** with consistent daily practice on **[LeetCode](https://leetcode.com/u/sumanjhanp1/)**
+- 📅 Solved **250+ DSA problems** with consistent daily practice, including on **[LeetCode](https://leetcode.com/u/sumanjhanp1/)**
 - 🏆 Proficiency: **Arrays & Strings** → **Advanced** | **Trees & Graphs** → **Intermediate** | **DP** → **Intermediate**
 
 ---
